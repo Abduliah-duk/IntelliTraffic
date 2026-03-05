@@ -1,0 +1,9 @@
+torch>=2.2.0
+torch-geometric
+polars>=1.0.0
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyyaml
+tqdm
